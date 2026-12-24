@@ -48,7 +48,7 @@ export default function Containers() {
     <div className="mx-auto max-w-6xl space-y-6">
       <div>
         <h2 className="text-xl font-bold text-foreground">Container Images</h2>
-        <p className="mt-1 text-sm text-foreground/50">
+        <p className="mt-1 text-sm text-foreground/60">
           Docker images built and stored in your container registry
         </p>
       </div>
@@ -72,8 +72,8 @@ export default function Containers() {
       {!loading && filtered.length === 0 && (
         <div className="flex flex-col items-center justify-center rounded-xl border border-border bg-surface p-12 text-center">
           <Container className="mb-3 h-10 w-10 text-foreground/20" />
-          <p className="text-sm font-medium text-foreground/50">No containers found</p>
-          <p className="mt-1 text-xs text-foreground/40">
+          <p className="text-sm font-medium text-foreground/60">No containers found</p>
+          <p className="mt-1 text-xs text-foreground/60">
             {search ? "Try a different search term" : "Container images will appear here after builds complete"}
           </p>
         </div>
@@ -90,7 +90,7 @@ export default function Containers() {
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-foreground">{container.name}</p>
-                    <p className="text-xs text-foreground/40">{getProjectName(container.project_id)}</p>
+                    <p className="text-xs text-foreground/60">{getProjectName(container.project_id)}</p>
                   </div>
                 </div>
                 <StatusBadge status="COMPLETED" size="sm" />
@@ -101,8 +101,8 @@ export default function Containers() {
                   <span className="truncate">{container.image_uri}:{container.tag}</span>
                 </div>
                 <div className="flex items-center justify-between text-xs">
-                  <span className="text-foreground/40">{formatSize(container.size_bytes)}</span>
-                  <span className="text-foreground/40">Pushed {formatTime(container.pushed_at)}</span>
+                  <span className="text-foreground/60">{formatSize(container.size_bytes)}</span>
+                  <span className="text-foreground/60">Pushed {formatTime(container.pushed_at)}</span>
                 </div>
               </div>
             </div>
