@@ -38,8 +38,8 @@ export default function ActivityFeed({ activities }: ActivityFeedProps) {
     return (
       <div className="flex flex-col items-center justify-center rounded-xl border border-border bg-surface p-10 text-center">
         <Clock className="mb-3 h-10 w-10 text-foreground/20" />
-        <p className="text-sm font-medium text-foreground/50">No recent activity</p>
-        <p className="mt-1 text-xs text-foreground/40">
+        <p className="text-sm font-medium text-foreground/60">No recent activity</p>
+        <p className="mt-1 text-xs text-foreground/60">
           Activity from containerizations and deployments will show up here.
         </p>
       </div>
@@ -64,7 +64,7 @@ export default function ActivityFeed({ activities }: ActivityFeedProps) {
                   <span className="font-medium">{activity.project}</span>{" "}
                   {activity.message}
                 </p>
-                <p className="mt-0.5 text-xs text-foreground/40">{activity.timestamp}</p>
+                <p className="mt-0.5 text-xs text-foreground/60">{activity.timestamp}</p>
               </div>
             </div>
           );
