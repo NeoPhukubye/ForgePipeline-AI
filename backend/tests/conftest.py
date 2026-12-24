@@ -1,6 +1,7 @@
 """Test fixtures for the FastAPI backend."""
 
 import os
+import threading
 
 import pytest
 from fastapi.testclient import TestClient
@@ -15,6 +16,11 @@ def reset_db(tmp_path):
 
     init_db()
     yield
+    # Deploy requests start a background thread that writes to this database.
+    for thread in threading.enumerate():
+        if thread.name.startswith("pipeline-"):
+            thread.join(timeout=30)
+            assert not thread.is_alive(), f"{thread.name} did not finish"
     if os.path.exists(db_path):
         os.unlink(db_path)
 
