@@ -14,7 +14,7 @@ export default function Settings() {
       {/* Header */}
       <div>
         <h2 className="text-xl font-bold text-foreground">Settings</h2>
-        <p className="mt-1 text-sm text-foreground/50">
+        <p className="mt-1 text-sm text-foreground/60">
           Configure your deployment preferences and credentials
         </p>
       </div>
@@ -27,7 +27,7 @@ export default function Settings() {
           </div>
           <div>
             <h3 className="text-sm font-semibold text-foreground">Cloud Provider Credentials</h3>
-            <p className="text-xs text-foreground/50">Manage your AWS, GCP, or Azure credentials</p>
+            <p className="text-xs text-foreground/60">Manage your AWS, GCP, or Azure credentials</p>
           </div>
         </div>
         <div className="space-y-4">
@@ -59,7 +59,7 @@ export default function Settings() {
           </div>
           <div>
             <h3 className="text-sm font-semibold text-foreground">Deployment Preferences</h3>
-            <p className="text-xs text-foreground/50">Default deployment behaviour</p>
+            <p className="text-xs text-foreground/60">Default deployment behaviour</p>
           </div>
         </div>
         <div className="space-y-4">
@@ -86,7 +86,7 @@ export default function Settings() {
           </div>
           <div>
             <h3 className="text-sm font-semibold text-foreground">Notifications</h3>
-            <p className="text-xs text-foreground/50">Configure when you receive alerts</p>
+            <p className="text-xs text-foreground/60">Configure when you receive alerts</p>
           </div>
         </div>
         <div className="space-y-4">
