@@ -67,7 +67,7 @@ export default function Dashboard() {
       <div className="flex items-center justify-between">
         <div>
           <h2 className="text-xl font-bold text-foreground">Dashboard</h2>
-          <p className="mt-1 text-sm text-foreground/50">
+          <p className="mt-1 text-sm text-foreground/60">
             Overview of your deployment pipeline and recent activity
           </p>
         </div>
@@ -112,11 +112,11 @@ export default function Dashboard() {
           <div className="rounded-xl border border-border bg-surface">
             <div className="flex items-center justify-between border-b border-border px-5 py-3">
               <h3 className="text-sm font-semibold text-foreground">Recent Projects</h3>
-              <span className="text-xs text-foreground/40">{recentProjects.length} shown</span>
+              <span className="text-xs text-foreground/60">{recentProjects.length} shown</span>
             </div>
             <div className="divide-y divide-border">
               {recentProjects.length === 0 && (
-                <p className="px-5 py-6 text-center text-sm text-foreground/40">
+                <p className="px-5 py-6 text-center text-sm text-foreground/60">
                   {connected ? "No projects yet. Create one to get started." : "Start the backend to see real data."}
                 </p>
               )}
@@ -124,10 +124,10 @@ export default function Dashboard() {
                 <div key={project.id} className="flex items-center justify-between px-5 py-3.5 transition-colors hover:bg-muted/50">
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-sm font-medium text-foreground">{project.name}</p>
-                    <p className="truncate text-xs text-foreground/40">{project.repo}</p>
+                    <p className="truncate text-xs text-foreground/60">{project.repo}</p>
                   </div>
                   <div className="flex items-center gap-3">
-                    <span className="hidden text-xs text-foreground/50 sm:block">{project.cloud}</span>
+                    <span className="hidden text-xs text-foreground/60 sm:block">{project.cloud}</span>
                     <StatusBadge status={project.status} size="sm" />
                   </div>
                 </div>
