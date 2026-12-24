@@ -86,7 +86,7 @@ export default function Projects() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h2 className="text-xl font-bold text-foreground">Projects</h2>
-          <p className="mt-1 text-sm text-foreground/50">
+          <p className="mt-1 text-sm text-foreground/60">
             Manage your containerization and deployment projects
           </p>
         </div>
@@ -157,8 +157,8 @@ export default function Projects() {
       {!loading && filtered.length === 0 && (
         <div className="flex flex-col items-center justify-center rounded-xl border border-border bg-surface p-12 text-center">
           <GitBranch className="mb-3 h-10 w-10 text-foreground/20" />
-          <p className="text-sm font-medium text-foreground/50">No projects found</p>
-          <p className="mt-1 text-xs text-foreground/40">
+          <p className="text-sm font-medium text-foreground/60">No projects found</p>
+          <p className="mt-1 text-xs text-foreground/60">
             {search ? "Try a different search term" : "Create your first project to get started"}
           </p>
         </div>
@@ -182,7 +182,7 @@ export default function Projects() {
                 <tr key={project.id} className="transition-colors hover:bg-muted/30">
                   <td className="px-5 py-3.5">
                     <p className="font-medium text-foreground">{project.name}</p>
-                    <p className="text-xs text-foreground/40">Updated {getProjectUpdated(project)}</p>
+                    <p className="text-xs text-foreground/60">Updated {getProjectUpdated(project)}</p>
                   </td>
                   <td className="px-5 py-3.5">
                     <span className="text-foreground/70">{project.source_repo_url}</span>

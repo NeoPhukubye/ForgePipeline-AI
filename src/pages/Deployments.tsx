@@ -72,7 +72,7 @@ export default function Deployments() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h2 className="text-xl font-bold text-foreground">Deployments</h2>
-          <p className="mt-1 text-sm text-foreground/50">
+          <p className="mt-1 text-sm text-foreground/60">
             Monitor containerization and deployment tasks
           </p>
         </div>
@@ -116,8 +116,8 @@ export default function Deployments() {
       {!loading && filtered.length === 0 ? (
         <div className="flex flex-col items-center justify-center rounded-xl border border-border bg-surface p-12 text-center">
           <Terminal className="mb-3 h-10 w-10 text-foreground/20" />
-          <p className="text-sm font-medium text-foreground/50">No deployments found</p>
-          <p className="mt-1 text-xs text-foreground/40">
+          <p className="text-sm font-medium text-foreground/60">No deployments found</p>
+          <p className="mt-1 text-xs text-foreground/60">
             {search ? "Try a different search term" : "Trigger a deployment from your projects page"}
           </p>
         </div>
@@ -135,7 +135,7 @@ export default function Deployments() {
                       {task.task_type}
                     </span>
                   </div>
-                  <p className="mt-0.5 text-xs text-foreground/40">
+                  <p className="mt-0.5 text-xs text-foreground/60">
                     Started {formatTime(task.started_at)} · Duration: {formatDuration(task.duration_seconds)}
                   </p>
                 </div>
@@ -155,7 +155,7 @@ export default function Deployments() {
                 <div className="border-t border-border px-5 py-4">
                   <div className="log-viewer max-h-48 overflow-y-auto rounded-lg bg-black/40 p-3">
                     {(logs[task.id] || []).length === 0 && (
-                      <p className="terminal-text text-foreground/40">No logs available yet...</p>
+                      <p className="terminal-text text-foreground/60">No logs available yet...</p>
                     )}
                     {(logs[task.id] || []).map((log) => {
                       const level = log.level === "ERROR" ? "text-destructive"
