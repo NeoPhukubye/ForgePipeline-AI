@@ -16,7 +16,7 @@ export default function StatCard({ title, value, icon, trend, subtitle }: StatCa
           <p className="text-sm font-medium text-foreground/60">{title}</p>
           <p className="text-2xl font-bold tracking-tight text-foreground">{value}</p>
           {subtitle && (
-            <p className="text-xs text-foreground/50">{subtitle}</p>
+            <p className="text-xs text-foreground/60">{subtitle}</p>
           )}
           {trend && (
             <p className={`flex items-center gap-1 text-xs font-medium ${trend.positive ? "text-accent" : "text-destructive"}`}>
