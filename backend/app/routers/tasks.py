@@ -167,6 +167,7 @@ def trigger_deploy(body: DeployRequest):
     thread = threading.Thread(
         target=_run_pipeline,
         args=(task_id, body.project_id, body.task_type.value, body.dry_run),
+        name=f"pipeline-{task_id}",
         daemon=True,
     )
     thread.start()
