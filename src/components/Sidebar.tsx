@@ -64,7 +64,7 @@ export default function Sidebar() {
       <div className="border-t border-border p-2">
         <button
           onClick={() => setCollapsed(!collapsed)}
-          className="flex w-full items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm text-foreground/50 transition-all duration-150 hover:bg-muted hover:text-foreground"
+          className="flex w-full items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm text-foreground/60 transition-all duration-150 hover:bg-muted hover:text-foreground"
           aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
         >
           {collapsed ? <ChevronRight className="h-4 w-4" /> : (
